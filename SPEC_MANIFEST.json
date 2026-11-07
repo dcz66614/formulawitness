@@ -1,0 +1,38 @@
+{
+  "project_id": "P014",
+  "slug": "formulawitness",
+  "project_name_zh": "公式试车台",
+  "project_name_en": "FormulaWitness",
+  "spec_version": "1.0.0",
+  "created_date": "2026-11-06",
+  "status": "SPECIFICATION_NOT_IMPLEMENTED",
+  "license": "GPL-3.0-only",
+  "files": [
+    {
+      "path": "PROJECT_BOOK.md",
+      "bytes": 19496,
+      "sha256": "77c2238add753c43bf9f91cfe7ecea6a567f5f204ef45bf86f233e67ecdc22ea"
+    },
+    {
+      "path": "PROJECT_BOOK.docx",
+      "bytes": 48648,
+      "sha256": "92c583dfe72f41a809d4bcc0e1d3ec574333b2c53872431899b8463727b1da23"
+    },
+    {
+      "path": "IMPLEMENTATION_PLAN.md",
+      "bytes": 15894,
+      "sha256": "8b5d55e7871c0ad719a99b7fc36520b7b4f49649c64b1bc4236f44ec8d12cdef"
+    },
+    {
+      "path": "IMPLEMENTATION_PLAN.docx",
+      "bytes": 46642,
+      "sha256": "602a19938bdef02775ef7a4ad08f0c7a386d58a80605bba96365a053a1b5496e"
+    },
+    {
+      "path": "IDEATION_REPORT.md",
+      "bytes": 32783,
+      "sha256": "202708d6af278031dc023eda68415ea3e4b36c735276a334bdbe005759a15a52"
+    }
+  ],
+  "bundle_policy": "P014_SPEC_BUNDLE.zip contains the five files listed above plus SPEC_MANIFEST.json; ZIP is not self-hashed."
+}
